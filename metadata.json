@@ -1,0 +1,6 @@
+{
+  "name": "Klangform Audio",
+  "description": "Precision studio audio storefront with interactive 360-degree 3D product inspection for headphones, wireless earbuds, and architectural speakers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
